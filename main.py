@@ -19,7 +19,7 @@ def computer_guess_game():
         feedback = input("Enter H for Higher, L for Lower, or C for Correct: ").lower()
 
         if feedback == "c":
-            print(f"\n🎉 I guessed your number in {attempts} attempts!")
+            print(f"\n I guessed your number in {attempts} attempts!")
             break
         elif feedback == "h":
             low = guess + 1
